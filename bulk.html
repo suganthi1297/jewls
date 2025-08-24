@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jewellery collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * {
+            box-sizing: border-box;
+            font-family: "Roboto", sans-serif;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            margin-right: 30px;
+        }
+
+        .nav-item a {
+            display: flex;
+            justify-content: space-between;
+            margin-right: 40px;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .nav-icon i {
+            font-size: 30px;
+            margin-right: 30px;
+        }
+
+        .navbar {
+            border-bottom: 2px solid darkred;
+
+        }
+
+        .search-bar {
+
+            border-radius: 10px;
+            margin-right: 50px;
+            position: relative;
+            color: black;
+            font-weight: 500;
+
+        }
+
+         .search-bar input {
+            border-color: darkred;
+
+        } 
+
+        .search-bar i {
+            position: absolute;
+            top: 40%;
+            right: 10px;
+            transform: translateY(-50%);
+            color: black;
+            font-size: 20px;
+        }
+        .footer {
+      background-color: #6b0000; /* Dark red */
+      color: #fff;
+      padding: 40px 20px 20px;
+    }
+    .footer-logo{
+        width:100px;
+        height:100px;
+    }
+    .footer h5 {
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+    .footer ul {
+      list-style: none;
+      padding: 0;
+    }
+    .footer ul li {
+      margin-bottom: 8px;
+    }
+    .footer ul li a {
+      color: #fff;
+      text-decoration: none;
+    }
+    .footer ul li a:hover {
+      text-decoration: underline;
+    }
+    .footer-bottom {
+      border-top: 1px solid #fff;
+      margin-top: 20px;
+      padding-top: 10px;
+      text-align: center;
+    }
+    .footer .social-icons a {
+      font-size: 30px;
+      margin-right: 12px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .footer .social-icons a:hover {
+      color: #ffd700; /* gold hover */
+    }
+    .icon-text {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .icon-text i {
+      margin-right: 8px;
+    }
+    .payment-footer{
+        display: flex;
+        justify-content: space-between;
+    }
+    .payment-footer i{
+        font-size: 30px;
+    }
+    /* Product Section */
+.product-section img {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width:300px;
+  height:200px;
+}
+
+/* Seller Info */
+.seller-info {
+  max-width: 280px;
+  margin-left: auto;
+}
+
+/* More Products */
+.more-products .card {
+  border: 1px solid #eee;
+  transition: transform 0.3s;
+}
+.more-products .card:hover {
+  transform: scale(1.03);
+}
+
+/* Company Profile */
+.company-profile {
+  background: #fafafa;
+}
+
+/* Contact Form */
+.contact-seller textarea {
+  resize: none;
+}
+
+/* Reviews */
+.reviews {
+  background: #fffdf7;
+}
+
+/* ======= MEDIA QUERIES ======= */
+@media (max-width: 767.98px) {
+  .seller-info {
+    max-width: 100%;
+    margin: 15px 0;
+  }
+  .more-products .col-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .more-products .col-md-4 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+@media (min-width: 992px) {
+  .more-products .col-md-4 {
+    flex: 0 0 33.33%;
+    max-width: 33.33%;
+  }
+}
+
+
+
+        </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-light">
+        <div class="container-fluid">
+            <!-- <a class="navbar-brand" href="#"> <span class="drive-title">Drive</span> <span
+                    class="bike-title">RP</span></a> -->
+            <img src="jewl logo.png" class="logo">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="new arrivals.html">New Arrivals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="categories.html">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bridal.html">Bridal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="craft.html">Craft</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link login" href="contact.html">Contact</a>
+                    </li>
+
+
+                </ul>
+
+                <div class="search-bar">
+                    <input type="text" placeholder="search here..." />
+                    <i class='bx bx-search-alt-2'></i>
+                </div>
+
+
+                <div class="nav-icon">
+                    <i class='bx bxs-user-circle'></i>
+                    <i class='bx bxs-cart'></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+<div class="container my-4">
+
+  <!-- Product Section -->
+  <div class="product-section card p-3 mb-4">
+    <div class="row">
+      <div class="col-md-4 ">
+        <img src="images/AD-NECKLACE-SET-NS-14634GR-1034-MB.jpg" class="img-fluid rounded" alt="Bridal Jewellery">
+      </div>
+      <div class="col-md-8">
+        <h5 class="fw-bold">Bridal Jewellery</h5>
+        <p><strong>Quantity</strong> | <a href="#" class="text-primary">Ask for Price</a></p>
+        <p>Want to know more about the item?<br> Tell us about the details you need.</p>
+        <div class="mb-3">
+          <button class="btn btn-outline-secondary btn-sm">Photos</button>
+          <button class="btn btn-outline-secondary btn-sm">Videos</button>
+          <button class="btn btn-outline-secondary btn-sm">Price</button>
+          <button class="btn btn-outline-secondary btn-sm">Specifications</button>
+        </div>
+        <button class="btn btn-danger">Request for Details</button>
+
+        <a href="pay.html" class="btn btn-danger">Pay Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Seller Information -->
+  
+
+  <!-- More from this Seller -->
+  <h6 class="fw-bold">More from this seller</h6>
+  <div class="row more-products mb-4">
+    <div class="col-6 col-md-3 mb-3">
+      <div class="card ">
+        <img src="images/Antique-Neckles-NS-5067-Ng-908-DKG.jpg" class="card-img-top" alt="">
+        <div class="card-body">
+          <p class="card-text">Design Kundan Necklace...</p>
+          <p class="fw-bold">₹ 1757788</p>
+          <button class="btn btn-danger w-100">Get Best Price</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3 mb-3">
+      <div class="card ">
+        <img src="images/TEMPLE--BANGELS-BG-2778RG-75-YY-12-QTY-2.jpg" class="card-img-top" alt="">
+        <div class="card-body">
+          <p class="card-text">Reverse Flower Antique...</p>
+          <p class="fw-bold">₹ 1757789</p>
+          <button class="btn btn-danger w-100">Get Best Price</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3 ">
+      <div class="card h-100">
+        <img src="images/KEMP-KAAN-CHIAN-EARRING-ER-16588RU-151-DKG.jpg" class="card-img-top" alt="">
+        <div class="card-body">
+          <p class="card-text">Bridal Kundan Earrings...</p>
+          <p class="fw-bold">₹ 1757789</p>
+          <button class="btn btn-danger w-100">Get Best Price</button>
+        </div>
+      </div>
+    </div>
+    
+  <div class="seller-info card col-6 col-md-3 mb-3">
+    <div class="d-flex align-items-center">
+      <img src="images/AD-EARRING-ER-15390W-75-MB.jpg" class="rounded me-3" width="70" height="70" alt="Seller">
+      <div>
+        <h6 class="mb-1">Jewellery</h6>
+        <p class="mb-1"><span class="badge bg-light text-dark">IND</span> | Coimbatore</p>
+        <p class="text-muted small">Manufacturer</p>
+      </div>
+    </div>
+    <div class="mt-2">
+      ⭐ 4.0 (31 Ratings)
+    </div>
+    <div class="mt-3">
+      <button class="btn btn-outline-dark w-100 mb-2">Show Number</button>
+      <button class="btn btn-danger w-100 mb-2">Get Best Price</button>
+      <button class="btn btn-success w-100">WhatsApp</button>
+    </div>
+  </div>
+  </div>
+  </div>
+  
+
+  <!-- Company Profile -->
+  <div class="company-profile card p-3 mb-4">
+    <h6 class="fw-bold">Company Profile</h6>
+    <p><strong>Sample Jewellery</strong></p>
+    <p>No 262,272, 4th Street, Saibaba Colony, Coimbatore - 641011 (K.K.Pudur)</p>
+    <p>Show Phone Number<br>www.jewellery.in<br>
+    <span class="text-success">Open Now</span> : Mon - Sun : 09:00 AM - 09:00 PM</p>
+    <p class="text-muted small">Hours And Services May Be Differ</p>
+  </div>
+
+  <!-- Contact Form -->
+   <div class="product-section card p-3 mb-4">
+    <div class="row">
+      <div class="col-md-6 ">
+  <div class="contact-seller card p-3 mb-4">
+    <h6 class="fw-bold">Send your message to this supplier</h6>
+    <form>
+      <div class="mb-2">
+        <label>To : <strong>Sample Jewellery</strong></label>
+      </div>
+      <div class="row g-2 mb-3">
+        <div class="col-6">
+          <input type="number" class="form-control" placeholder="Quantity">
+        </div>
+        <div class="col-6">
+          <select class="form-select">
+            <option>Piece</option>
+            <option>Set</option>
+          </select>
+        </div>
+      </div>
+      
+      
+<textarea class="form-control mb-2" rows="3" placeholder="Type product details like colour"></textarea>
+      <div class="alert alert-danger p-2 small">
+    
+    
+      
+        <strong>Note:</strong> For better quotations, include: <br>
+        - A self introduction <br>
+        - Special requests, if any
+      </div>
+      <button class="btn btn-danger">Send your message</button>
+    </form>
+    </div>
+    </div>
+     <div class="side col-md-6 ">
+    <img src="pexels-breakingpic-2980 (1).jpg"/>
+    </div>
+
+</div>
+  </div>
+  </div>
+
+  
+
+  
+
+  
+  
+
+
+  <!-- Reviews Section -->
+  <div class="reviews card p-3">
+    <h6 class="fw-bold">Reviews & Ratings - Sample Jewellery</h6>
+    <p><span class="badge bg-danger">4.0</span> 31 Ratings</p>
+    <p class="small">100% Authenticated & Trusted ratings from Justdial users</p>
+    <div class="mb-2">⭐ ⭐ ⭐ ⭐ ☆ Recent Rating Trend</div>
+    <div class="review-item border-top pt-2">
+      <p><strong>Shiva Karthik</strong> - 4 Reviews</p>
+      ⭐ ⭐ ☆ ☆ ☆
+    </div>
+    <div class="review-item border-top pt-2">
+        <p><strong>THANSHIQ ENTERPRISES</strong></p>
+        <P>3 reviews,53 followers</P>
+        ⭐ ⭐ ⭐ ⭐
+    </div>
+     <div class="review-item border-top pt-2">
+        <p><strong>Aditya lad</strong></p>
+        <P>23 reviews</P>
+        ⭐ ⭐ ⭐ ⭐
+    </div>
+    <div class="review-item border-top pt-2">
+        <p><strong>Baban Choudhary</strong></p>
+        <P>4 reviews</P>
+        ⭐ ⭐ ⭐ ⭐
+    </div>
+    
+  </div>
+
+</div>
+
+
+
+
+      <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <!-- Logo -->
+        <div class="col-md-3 mb-4 mb-md-0 text-center">
+          <img src="jewl logo.png" alt="Logo"  class="footer-logo " width="60">
+          <p class="mt-2">JEWELRY</p>
+        </div>
+
+        <!-- Online Shopping -->
+        <div class="col-md-3 mb-4 mb-md-0">
+          <h5>ONLINE SHOPPING</h5>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Bridal</a></li>
+            <li><a href="#">Craft</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Useful Links -->
+        <div class="col-md-3 mb-4 mb-md-0">
+          <h5>USEFUL LINKS</h5>
+          <ul>
+            <li><a href="#">T&C</a></li>
+            <li><a href="#">Shipping & Delivery</a></li>
+            <li><a href="#">Cancellation</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Return / Refunds</a></li>
+            <li><a href="#">Payments</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Us -->
+        <div class="col-md-3">
+          <h5>CONTACT US</h5>
+          <div class="icon-text">
+            <i class="fas fa-map-marker-alt"></i>
+            <p class="mb-0">Manek Ratna <br>
+              3rd Floor, Block No. 304, <br>
+              Ryna Arcade, Zakaria Road, Malad (W), <br>
+              Mumbai, Maharashtra 400064
+            </p>
+          </div>
+          <div class="icon-text">
+            <i class="fas fa-phone"></i>
+            <p class="mb-0">+91 8879438031</p>
+          </div>
+          <div class="icon-text">
+            <i class="fas fa-envelope"></i>
+            <p class="mb-0">info@manekratna.com</p>
+          </div>
+          <h6 class="mt-3">Keep In Touch</h6>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Payment & Delivery Icons -->
+       <div class="payment-footer">
+      <div class="row text-center mt-4">
+
+        <div class="col-md-6 icon-text justify-content-center">
+          <i class="fas fa-shield-alt"></i>
+          <span>100% SECURED PAYMENT GATEWAY</span>
+        </div>
+        <div class="col-md-6 icon-text justify-content-center">
+          <i class="fas fa-globe"></i>
+          <span>INTERNATIONAL DELIVERY</span>
+        </div>
+      </div>
+</div>
+      <!-- Footer Bottom -->
+      <div class="footer-bottom mt-3">
+        <p>© 2021-2025 www.manekratna.com All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+ <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
